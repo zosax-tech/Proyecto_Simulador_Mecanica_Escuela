@@ -91,13 +91,12 @@ El programa acepta:
 
 Los datos se convierten internamente a coulombs y metros antes de aplicar las ecuaciones.
 
-## Validaciones y consideraciones
+## Notas y Cosas que no se pueden hacer 
 - No se aceptan cargas con valor cero.
 - No se permiten dos cargas en la misma posición.
 - No se calcula el campo exactamente en la posición de una carga.
 - Una carga no se incluye en el cálculo de la fuerza sobre sí misma.
 - El modelo considera cargas puntuales y condiciones electrostáticas ideales.
-- El proyecto solicita al menos tres cargas en el modo 2D. En la versión revisada, la validación del botón de cálculo permite continuar con dos cargas; se recomienda cambiarla para que exija tres cuando el modo sea 2D.
 
 ## Referencia
 Proyecto final – Tercer parcial, Mecánica y Electromagnetismo. Presentación de clase: *Campo eléctrico y fuerzas eléctricas*, Dr. David Correa Coyac, Unidad 2.1.
