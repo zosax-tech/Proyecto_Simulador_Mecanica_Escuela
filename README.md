@@ -1,1 +1,0 @@
-# Proyecto_Simulador_Mecanica
